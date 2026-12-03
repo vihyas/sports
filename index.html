@@ -2,219 +2,226 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nasen Sports Shop | Pro Athletic Gear &amp; Equipment</title>
-  <meta name="description" content="Nasen Sports Shop — Professional sports equipment, cricket gear, football, badminton, fitness &amp; dedicated customer service. Order or inquire via WhatsApp +91 81898 46535." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nesan Sports Gallery — Palani | Pro Sports Gear &amp; Equipment</title>
+  <meta name="description" content="Nesan Sports Gallery, 35 Red Cross Road, Shanmugapuram, Palani — Match-grade cricket, football, badminton, tennis &amp; fitness gear with responsive customer service. WhatsApp +91 81898 46535." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Top Announcement & Direct WhatsApp Strip -->
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <p class="top-bar-text">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        Genuine Match-Grade Gear &bull; Same-Day Dispatch &bull; Pro Equipment Advice
-      </p>
-      <a class="top-bar-wa" href="https://wa.me/918189846535?text=Hello%20Nasen%20Sports%20Shop%2C%20I%20would%20like%20assistance%20with%20sports%20gear." target="_blank" rel="noopener noreferrer">
-        <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.2-4.96-4.4-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.75 1.24 1.61 2 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.15.48.22.55.34.08.13.08.73-.16 1.41z"/></svg>
-        WhatsApp Support: +91 81898 46535
-      </a>
-    </div>
-  </div>
-
-  <!-- Main Navigation -->
+  <!-- Sticky Industrial Header -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Nasen Sports Shop Home">
-        <span class="brand-mark" aria-hidden="true">NS</span>
+      <a href="#top" class="brand" aria-label="Nesan Sports Gallery Home">
+        <span class="brand-mark" aria-hidden="true">NSG</span>
         <span class="brand-text">
-          <span class="brand-name">NASEN SPORTS SHOP</span>
-          <span class="brand-tagline">Pro Athletic Outfitter</span>
+          <span class="brand-name">Nesan Sports Gallery</span>
+          <span class="brand-meta">35 Red Cross Rd, Palani</span>
         </span>
       </a>
 
-      <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="#categories">Categories</a>
-        <a href="#products">Products</a>
-        <a href="#customer-service">Customer Service</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#categories">Categories</a>
+          <a href="#products">Product List</a>
+          <a href="#customer-service">Customer Service</a>
+          <a href="#location">Map &amp; Location</a>
+        </nav>
 
-      <div class="header-actions">
-        <button class="bag-trigger" id="open-bag-btn" type="button" aria-label="Open inquiry bag">
-          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-          <span class="bag-label">Order List</span>
-          <span class="bag-count" id="bag-count">0</span>
-        </button>
-        <a class="btn btn-wa-nav" href="https://wa.me/918189846535?text=Hello%20Nasen%20Sports%20Shop%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer">
-          Chat on WhatsApp
-        </a>
-        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+        <div class="header-actions">
+          <button class="bag-trigger" id="open-bag-btn" type="button" aria-label="Open order list">
+            <span>Order List</span>
+            <span class="bag-count" id="bag-count">0</span>
+          </button>
+          <a class="btn btn-lime btn-sm hide-mobile" href="https://wa.me/918189846535?text=Hello%20Nesan%20Sports%20Gallery%2C%20I%20would%20like%20assistance%20with%20sports%20gear." target="_blank" rel="noopener noreferrer">
+            WhatsApp +91 81898 46535
+          </a>
+          <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
+    <!-- Mobile Navigation -->
     <div class="mobile-nav" id="mobile-nav" hidden>
       <a href="#categories">Categories</a>
       <a href="#products">Sports Product List</a>
       <a href="#customer-service">Customer Service</a>
-      <a href="#contact">Contact &amp; Store Info</a>
+      <a href="#location">Google Map &amp; Address</a>
+      <a href="#contact">Contact &amp; Hours</a>
       <a class="mobile-wa-link" href="https://wa.me/918189846535" target="_blank" rel="noopener noreferrer">WhatsApp: +91 81898 46535</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
+    <!-- Hero Section (Congrue-Inspired Dark Charcoal + Isometric 3D Stage) -->
     <section class="hero">
-      <div class="hero-media">
-        <img src="assets/hero-gear.jpg" alt="Nasen Sports Shop collection of cricket bats, match footballs, badminton rackets, and athletic gear" />
-        <div class="hero-overlay"></div>
-      </div>
-      <div class="container hero-content">
-        <div class="hero-badge">Authorized Multi-Sport Outfitter</div>
-        <h1 class="hero-title">GEAR BUILT FOR <span class="accent-text">MATCH DAY</span></h1>
-        <p class="hero-subtitle">
-          Welcome to <strong>Nasen Sports Shop</strong> — precision-selected cricket willows, tournament footballs, carbon racquet systems, and strength essentials backed by responsive human customer service.
-        </p>
-        <div class="hero-cta-row">
-          <a href="#products" class="btn btn-primary">Explore Product List</a>
-          <a href="#customer-service" class="btn btn-ghost">Customer Service Hub</a>
-          <a href="https://wa.me/918189846535?text=Hi%20Nasen%20Sports%20Shop%2C%20I%20need%20help%20choosing%20sports%20equipment." target="_blank" rel="noopener noreferrer" class="btn btn-wa-hero">
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.2-4.96-4.4-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.75 1.24 1.61 2 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.15.48.22.55.34.08.13.08.73-.16 1.41z"/></svg>
-            WhatsApp +91 81898 46535
-          </a>
+      <div class="hero-schematic" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="mono-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            NESAN SPORTS GALLERY &bull; PALANI
+          </div>
+          <h1 class="hero-title">Equip the athlete, <span class="lime-text">own match day.</span></h1>
+          <p class="hero-subtitle">
+            Every cricket willow, tournament football, carbon racquet, and strength essential — curated and inspected at <strong>35 Red Cross Road, Shanmugapuram, Palani</strong>, backed by instant WhatsApp customer care.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#products" class="btn btn-lime">Browse product list</a>
+            <a href="https://wa.me/918189846535?text=Hi%20Nesan%20Sports%20Gallery%2C%20I%20need%20help%20choosing%20sports%20equipment." target="_blank" rel="noopener noreferrer" class="btn btn-outline-lime">
+              WhatsApp +91 81898 46535
+            </a>
+            <a href="#customer-service" class="btn btn-ghost">Customer service</a>
+          </div>
+
+          <div class="hero-specs">
+            <div class="spec-cell">
+              <span class="spec-label">AUTHENTICITY</span>
+              <strong class="spec-val">100% Certified Gear</strong>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">WHATSAPP DESK</span>
+              <strong class="spec-val">+91 81898 46535</strong>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">STOREFRONT</span>
+              <strong class="spec-val">Shanmugapuram, Palani</strong>
+            </div>
+          </div>
         </div>
 
-        <div class="hero-metrics">
-          <div class="metric-item">
-            <span class="metric-value">100%</span>
-            <span class="metric-label">Authentic Gear</span>
-          </div>
-          <div class="metric-item">
-            <span class="metric-value">40+</span>
-            <span class="metric-label">Pro Brands &amp; Kits</span>
-          </div>
-          <div class="metric-item">
-            <span class="metric-value">&lt;15 min</span>
-            <span class="metric-label">WhatsApp Response</span>
-          </div>
-          <div class="metric-item">
-            <span class="metric-value">7 Days</span>
-            <span class="metric-label">Easy Exchanges</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Trust Pillars -->
-    <section class="trust-strip" aria-label="Shop Guarantees">
-      <div class="container trust-grid">
-        <div class="trust-card">
-          <div class="trust-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-          </div>
-          <div>
-            <h3>Certified Original Equipment</h3>
-            <p>Every bat, racquet, ball, and shoe is quality-inspected before dispatch.</p>
-          </div>
-        </div>
-        <div class="trust-card">
-          <div class="trust-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-          </div>
-          <div>
-            <h3>Pro Custom Services</h3>
-            <p>Complimentary bat knocking advice, custom racquet stringing &amp; sizing guidance.</p>
-          </div>
-        </div>
-        <div class="trust-card">
-          <div class="trust-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          </div>
-          <div>
-            <h3>Direct WhatsApp Concierge</h3>
-            <p>Message +91 81898 46535 for live stock photos, bulk club quotes &amp; tracking.</p>
+        <div class="hero-iso-stage">
+          <div class="iso-frame tilt-surface">
+            <div class="iso-topbar">
+              <span class="mono-tag">3D // PRO EQUIPMENT BAY</span>
+              <span class="mono-tag lime-pill">LIVE STOCK</span>
+            </div>
+            <div class="iso-media">
+              <img src="assets/hero-gear.jpg" id="hero-iso-img" alt="3D isometric sports equipment display at Nesan Sports Gallery" />
+              <div class="iso-wireframe" aria-hidden="true"></div>
+            </div>
+            <div class="iso-footer">
+              <div>
+                <span class="mono-caption">DISPATCH &amp; PICKUP</span>
+                <p>35 Red Cross Road, Shanmugapuram, Palani</p>
+              </div>
+              <a class="iso-link" href="#products">View 16 SKUs &rarr;</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Featured Sports Categories -->
-    <section class="section" id="categories">
+    <!-- Bento Strip: Core Standards -->
+    <section class="section-band" aria-label="Store Standards">
       <div class="container">
-        <div class="section-header">
+        <div class="bento-3">
+          <article class="bento-card tilt-surface">
+            <span class="mono-index">01 / INSPECTION</span>
+            <h3>Verified Match-Grade Stock</h3>
+            <p>Every bat grain, ball seam, racquet tension, and footwear sole is checked before handover or dispatch.</p>
+          </article>
+          <article class="bento-card tilt-surface">
+            <span class="mono-index">02 / WORKSHOP</span>
+            <h3>Bat Knocking &amp; Stringing</h3>
+            <p>Precision machine knocking, toe-guard fitting, and digital racquet stringing (18–30 lbs) done in-house.</p>
+          </article>
+          <article class="bento-card tilt-surface">
+            <span class="mono-index">03 / SUPPORT</span>
+            <h3>Direct WhatsApp Concierge</h3>
+            <p>Message +91 81898 46535 for live gear photos, sizing advice, academy quotes, and 7-day exchanges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // Sports Categories -->
+    <section class="section-band" id="categories">
+      <div class="container">
+        <div class="section-head">
           <div>
-            <span class="section-eyebrow">Shop By Discipline</span>
-            <h2 class="section-title">Performance Categories</h2>
+            <span class="mono-eyebrow">01 // DISCIPLINES</span>
+            <h2 class="section-title">Every sport we outfit.</h2>
           </div>
-          <p class="section-desc">Select a sport to filter our curated equipment list instantly.</p>
+          <p class="section-desc">Select a discipline card to filter the official Nesan Sports Gallery product list immediately.</p>
         </div>
 
-        <div class="category-grid">
-          <button class="category-card" type="button" data-filter-jump="Cricket">
+        <div class="category-bento">
+          <button class="category-card tilt-surface" type="button" data-filter-jump="Cricket">
+            <div class="category-head">
+              <span class="mono-index">CAT-01</span>
+              <span class="mono-count">04 SKUS</span>
+            </div>
             <div class="category-img-wrap">
               <img src="assets/cat-cricket.jpg" alt="Cricket bats, balls, and protective gear" loading="lazy" />
             </div>
             <div class="category-info">
-              <span class="category-tag">4 Products</span>
               <h3>Cricket Pro Gear</h3>
-              <p>English &amp; Kashmir willow bats, leather balls, gloves &amp; kits.</p>
+              <p>English willow bats, alum-tanned leather balls, batting gloves &amp; wheelie kit bags.</p>
             </div>
           </button>
 
-          <button class="category-card" type="button" data-filter-jump="Football">
+          <button class="category-card tilt-surface" type="button" data-filter-jump="Football">
+            <div class="category-head">
+              <span class="mono-index">CAT-02</span>
+              <span class="mono-count">03 SKUS</span>
+            </div>
             <div class="category-img-wrap">
               <img src="assets/cat-football.jpg" alt="Match footballs and football cleats" loading="lazy" />
             </div>
             <div class="category-info">
-              <span class="category-tag">3 Products</span>
               <h3>Football &amp; Turf</h3>
-              <p>Thermo-bonded match balls, studded boots, shin guards &amp; gloves.</p>
+              <p>Thermo-bonded Size 5 match balls, FG/AG boots &amp; contact latex goalkeeper gloves.</p>
             </div>
           </button>
 
-          <button class="category-card" type="button" data-filter-jump="Racquet Sports">
+          <button class="category-card tilt-surface" type="button" data-filter-jump="Racquet Sports">
+            <div class="category-head">
+              <span class="mono-index">CAT-03</span>
+              <span class="mono-count">04 SKUS</span>
+            </div>
             <div class="category-img-wrap">
               <img src="assets/cat-racquet.jpg" alt="Badminton and tennis rackets" loading="lazy" />
             </div>
             <div class="category-info">
-              <span class="category-tag">4 Products</span>
               <h3>Badminton &amp; Tennis</h3>
-              <p>High-modulus carbon racquets, feather shuttles &amp; tournament strings.</p>
+              <p>High-modulus carbon racquets, goose feather shuttles &amp; thermal 6-pack bags.</p>
             </div>
           </button>
 
-          <button class="category-card" type="button" data-filter-jump="Fitness &amp; Court">
+          <button class="category-card tilt-surface" type="button" data-filter-jump="Fitness &amp; Court">
+            <div class="category-head">
+              <span class="mono-index">CAT-04</span>
+              <span class="mono-count">05 SKUS</span>
+            </div>
             <div class="category-img-wrap">
               <img src="assets/cat-fitness.jpg" alt="Dumbbells, basketballs, and running shoes" loading="lazy" />
             </div>
             <div class="category-info">
-              <span class="category-tag">5 Products</span>
               <h3>Fitness, Running &amp; Court</h3>
-              <p>Hex dumbbells, composite basketballs, grip mats &amp; sprint footwear.</p>
+              <p>Hex dumbbells, composite basketballs, agility ladders &amp; responsive running footwear.</p>
             </div>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- Sports Product List -->
-    <section class="section section-alt" id="products">
+    <!-- 02 // Sports Product List -->
+    <section class="section-band" id="products">
       <div class="container">
-        <div class="section-header">
+        <div class="section-head">
           <div>
-            <span class="section-eyebrow">Official Catalog</span>
-            <h2 class="section-title">Sports Product List</h2>
+            <span class="mono-eyebrow">02 // OFFICIAL CATALOG</span>
+            <h2 class="section-title">Every line, every sport.</h2>
           </div>
-          <p class="section-desc">Add items to your Order List or inquire directly on WhatsApp (+91 81898 46535) for instant availability and team discounts.</p>
+          <p class="section-desc">Add items to your Order List or tap WhatsApp (+91 81898 46535) for instant stock confirmation and team pricing.</p>
         </div>
 
-        <!-- Filter & Search Controls -->
+        <!-- Industrial Filter Bar -->
         <div class="catalog-controls">
           <div class="filter-pills" role="tablist" aria-label="Filter products by category">
             <button class="pill active" type="button" data-category="All">All Products</button>
@@ -228,7 +235,7 @@
           <div class="search-sort-group">
             <div class="search-box">
               <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              <input type="search" id="product-search" placeholder="Search bats, footballs, rackets..." aria-label="Search sports products" />
+              <input type="search" id="product-search" placeholder="Filter SKU, bat, football..." aria-label="Search sports products" />
             </div>
 
             <select id="product-sort" class="sort-select" aria-label="Sort products">
@@ -251,69 +258,70 @@
         <!-- Empty State -->
         <div class="empty-state" id="empty-state" hidden>
           <h3>No matching equipment found</h3>
-          <p>Try clearing your search or message us on WhatsApp (+91 81898 46535) — we also source custom orders!</p>
-          <button class="btn btn-primary" id="empty-reset-btn" type="button">Show All Products</button>
+          <p>Clear your filter or message Nesan Sports Gallery on WhatsApp (+91 81898 46535) for custom sourcing.</p>
+          <button class="btn btn-lime" id="empty-reset-btn" type="button">Reset catalog</button>
         </div>
       </div>
     </section>
 
-    <!-- Dedicated Customer Service Hub -->
-    <section class="section" id="customer-service">
+    <!-- 03 // Customer Service Hub -->
+    <section class="section-band" id="customer-service">
       <div class="container">
-        <div class="section-header">
+        <div class="section-head">
           <div>
-            <span class="section-eyebrow">We Stand Behind Every Game</span>
-            <h2 class="section-title">Customer Service &amp; Support</h2>
+            <span class="mono-eyebrow">03 // CUSTOMER SERVICE</span>
+            <h2 class="section-title">A front desk that answers fast.</h2>
           </div>
-          <p class="section-desc">Dedicated pre-purchase sizing advice, custom gear preparation, warranty support, and fast WhatsApp resolution.</p>
+          <p class="section-desc">Pre-purchase sizing help, bat knocking, racquet stringing, warranty claims, and bulk school/club orders.</p>
         </div>
 
-        <div class="service-pillars">
-          <article class="service-card">
-            <span class="service-num">01</span>
-            <h3>Equipment Sizing &amp; Advice</h3>
-            <p>Unsure about bat weight, shoe UK sizing, or racquet grip &amp; tension? Chat with our specialists before ordering for tailored recommendations.</p>
+        <div class="service-bento">
+          <article class="service-card tilt-surface">
+            <span class="mono-index">SVC-01</span>
+            <h3>Sizing &amp; Gear Advice</h3>
+            <p>Guidance on willow weight, shoe UK sizing, and racquet grip &amp; string tension before you buy.</p>
           </article>
-          <article class="service-card">
-            <span class="service-num">02</span>
-            <h3>Warranty &amp; 7-Day Returns</h3>
-            <p>Unused gear in original packaging qualifies for hassle-free 7-day exchanges. Manufacturer warranties are supported directly through our desk.</p>
+          <article class="service-card tilt-surface">
+            <span class="mono-index">SVC-02</span>
+            <h3>7-Day Easy Exchanges</h3>
+            <p>Unused gear in original packaging qualifies for quick 7-day exchanges and manufacturer warranty help.</p>
           </article>
-          <article class="service-card">
-            <span class="service-num">03</span>
-            <h3>Bat Knocking &amp; Stringing</h3>
-            <p>Request machine bat knocking, toe-guard fitting, or precision digital badminton stringing (18–30 lbs) when placing your order.</p>
+          <article class="service-card tilt-surface">
+            <span class="mono-index">SVC-03</span>
+            <h3>Knocking &amp; Stringing</h3>
+            <p>Machine bat knocking, oiling, anti-scuff sheets, and digital badminton stringing (18–30 lbs).</p>
           </article>
-          <article class="service-card">
-            <span class="service-num">04</span>
-            <h3>Academy &amp; Bulk Orders</h3>
-            <p>Supplying a school, college, or corporate tournament? Request custom team kits, trophies, and volume pricing within 2 hours.</p>
+          <article class="service-card tilt-surface">
+            <span class="mono-index">SVC-04</span>
+            <h3>School &amp; Club Quotes</h3>
+            <p>Volume pricing for Palani academies, colleges, and tournaments prepared within 2 hours.</p>
           </article>
         </div>
 
         <div class="support-workspace">
-          <!-- Interactive Support Request Form -->
+          <!-- Support Request Form -->
           <div class="support-form-card">
             <div class="support-form-head">
+              <span class="mono-index">TICKET // WHATSAPP DISPATCH</span>
               <h3>Submit a Customer Service Request</h3>
-              <p>Get a ticket confirmation immediately or send your inquiry directly to our WhatsApp desk at <strong>+91 81898 46535</strong>.</p>
+              <p>Send your request straight to WhatsApp <strong>+91 81898 46535</strong> or generate a local reference ticket.</p>
             </div>
 
             <form id="service-form" class="service-form" novalidate>
               <div class="form-row">
                 <div class="form-field">
-                  <label for="cs-name">Full Name *</label>
+                  <label for="cs-name">FULL NAME *</label>
                   <input type="text" id="cs-name" name="name" placeholder="e.g., Arjun Kumar" required />
                 </div>
                 <div class="form-field">
-                  <label for="cs-phone">Phone / WhatsApp Number *</label>
+                  <label for="cs-phone">PHONE / WHATSAPP *</label>
                   <input type="tel" id="cs-phone" name="phone" placeholder="+91 98XXX XXXXX" required />
                 </div>
               </div>
 
               <div class="form-row">
                 <div class="form-field">
-                  <label for="cs-topic">Service Topic *</label>
+                  <label for="cs-topic">SERVICE TOPIC *</label>
                   <select id="cs-topic" name="topic" required>
                     <option value="">Select a topic...</option>
                     <option value="Product Availability &amp; Pricing">Product Availability &amp; Pricing</option>
@@ -325,40 +333,44 @@
                   </select>
                 </div>
                 <div class="form-field">
-                  <label for="cs-order">Order ID / Product Name (Optional)</label>
-                  <input type="text" id="cs-order" name="orderRef" placeholder="e.g., NS-2041 or English Willow Bat" />
+                  <label for="cs-order">ORDER ID OR PRODUCT (OPTIONAL)</label>
+                  <input type="text" id="cs-order" name="orderRef" placeholder="e.g., NSG-2041 or English Willow Bat" />
                 </div>
               </div>
 
               <div class="form-field">
-                <label for="cs-message">How can we help you? *</label>
-                <textarea id="cs-message" name="message" rows="4" placeholder="Share product details, size preferences, or your question..." required></textarea>
+                <label for="cs-message">REQUEST DETAILS *</label>
+                <textarea id="cs-message" name="message" rows="4" placeholder="Share product details, sizing questions, or bulk kit quantities..." required></textarea>
               </div>
 
               <div class="form-actions">
-                <button type="submit" class="btn btn-primary">Send to WhatsApp Support</button>
-                <button type="button" id="save-ticket-btn" class="btn btn-outline">Log Support Ticket</button>
+                <button type="submit" class="btn btn-lime">Send to WhatsApp Support</button>
+                <button type="button" id="save-ticket-btn" class="btn btn-outline-light">Log Support Ticket</button>
               </div>
 
               <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
             </form>
           </div>
 
-          <!-- FAQ Accordion & Direct Escalation Card -->
+          <!-- Direct Desk & FAQ -->
           <div class="support-side">
             <div class="whatsapp-desk-card">
-              <div class="wa-badge">Live Desk &bull; Mon–Sun, 9:00 AM – 9:00 PM IST</div>
-              <h3>Instant WhatsApp Customer Care</h3>
-              <p>Prefer messaging directly? Tap below to connect with Nasen Sports Shop support for live photos, stock checks, and dispatch updates.</p>
+              <div class="mono-eyebrow">LIVE DESK &bull; MON–SUN 9AM–9PM</div>
+              <h3>Nesan Sports Gallery Support</h3>
+              <p>Visit us in Shanmugapuram, Palani or message our WhatsApp desk for live stock photos and pricing.</p>
               <div class="wa-number-box">
-                <span>WhatsApp Helpline</span>
+                <span>WHATSAPP HELPLINE</span>
                 <strong>+91 81898 46535</strong>
               </div>
+              <div class="wa-address-box">
+                <span>STOREFRONT ADDRESS</span>
+                <strong>35 Red Cross Road, Shanmugapuram, Palani</strong>
+              </div>
               <div class="wa-card-actions">
-                <a class="btn btn-wa-solid" href="https://wa.me/918189846535?text=Hello%20Nasen%20Sports%20Shop%20Customer%20Service%2C%20I%20need%20help%20with..." target="_blank" rel="noopener noreferrer">
-                  Start WhatsApp Chat
+                <a class="btn btn-lime" href="https://wa.me/918189846535?text=Hello%20Nesan%20Sports%20Gallery%20Customer%20Service%2C%20I%20need%20help%20with..." target="_blank" rel="noopener noreferrer">
+                  Chat on WhatsApp
                 </a>
-                <a class="btn btn-outline-light" href="tel:+918189846535">Call +91 81898 46535</a>
+                <a class="btn btn-outline-light" href="https://www.google.com/maps/search/?api=1&query=35+Red+Cross+Road,+Shanmugapuram,+Palani" target="_blank" rel="noopener noreferrer">Google Maps</a>
               </div>
             </div>
 
@@ -367,41 +379,41 @@
               <div class="faq-list" id="faq-list">
                 <div class="faq-item">
                   <button class="faq-q" type="button" aria-expanded="false">
-                    <span>How do I place an order on Nasen Sports Shop?</span>
+                    <span>How do I order from Nesan Sports Gallery?</span>
                     <span class="faq-icon" aria-hidden="true">+</span>
                   </button>
                   <div class="faq-a" hidden>
-                    Add your desired items to the <strong>Order List</strong> (top-right bag icon) and click <strong>Send Order via WhatsApp</strong>. Our team confirms stock, shares real photos if requested, and arranges payment &amp; same-day dispatch.
+                    Add items to your <strong>Order List</strong> and click <strong>Send Order via WhatsApp</strong>. We confirm availability, share real photos on request, and arrange store pickup or dispatch.
                   </div>
                 </div>
 
                 <div class="faq-item">
                   <button class="faq-q" type="button" aria-expanded="false">
-                    <span>Do you provide bat knocking and racquet stringing?</span>
+                    <span>Do you offer bat knocking and racquet stringing?</span>
                     <span class="faq-icon" aria-hidden="true">+</span>
                   </button>
                   <div class="faq-a" hidden>
-                    Yes! We offer machine knocking, oiling, and anti-scuff sheet application for cricket bats, as well as custom tension digital stringing for badminton and tennis racquets.
+                    Yes. We provide machine knocking, oiling, and anti-scuff sheet fitting for bats plus digital stringing (18–30 lbs) for badminton and tennis racquets.
                   </div>
                 </div>
 
                 <div class="faq-item">
                   <button class="faq-q" type="button" aria-expanded="false">
-                    <span>What is your return and exchange policy?</span>
+                    <span>What is your exchange and return window?</span>
                     <span class="faq-icon" aria-hidden="true">+</span>
                   </button>
                   <div class="faq-a" hidden>
-                    Unused items with original tags and packaging can be exchanged or returned within 7 days of delivery. Contact our WhatsApp desk at +91 81898 46535 with your invoice number for quick pickup.
+                    Unused equipment with original tags and packaging can be exchanged within 7 days. Message +91 81898 46535 or visit our store at 35 Red Cross Road, Shanmugapuram, Palani.
                   </div>
                 </div>
 
                 <div class="faq-item">
                   <button class="faq-q" type="button" aria-expanded="false">
-                    <span>Can academies or schools request bulk pricing?</span>
+                    <span>Do you supply schools, clubs, and academies?</span>
                     <span class="faq-icon" aria-hidden="true">+</span>
                   </button>
                   <div class="faq-a" hidden>
-                    Absolutely. We supply schools, colleges, coaching academies, and corporate tournaments with discounted kit bundles. Use the Customer Service form or message us on WhatsApp for a custom quote.
+                    Yes — academies, schools, and tournament organizers receive custom bulk pricing. Use the Customer Service form or message us on WhatsApp.
                   </div>
                 </div>
               </div>
@@ -410,28 +422,106 @@
         </div>
       </div>
     </section>
+
+    <!-- 04 // Google Maps Location -->
+    <section class="section-band" id="location">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-eyebrow">04 // STORE LOCATION</span>
+            <h2 class="section-title">Find us in Palani.</h2>
+          </div>
+          <p class="section-desc">Visit Nesan Sports Gallery in person to test bat pickup, check shoe fitment, or drop off racquets for custom stringing.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="map-frame">
+            <div class="map-topbar">
+              <span class="mono-tag">GOOGLE MAPS // 35 RED CROSS ROAD, SHANMUGAPURAM, PALANI</span>
+              <a class="iso-link" href="https://www.google.com/maps/search/?api=1&query=35+Red+Cross+Road,+Shanmugapuram,+Palani" target="_blank" rel="noopener noreferrer">Open full map &rarr;</a>
+            </div>
+            <div class="map-embed-wrap">
+              <iframe
+                title="Nesan Sports Gallery — 35 Red Cross Road, Shanmugapuram, Palani"
+                src="https://maps.google.com/maps?q=35+Red+Cross+Road,+Shanmugapuram,+Palani&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+
+          <aside class="location-card">
+            <span class="mono-index">SHOWROOM // PALANI</span>
+            <h3>Nesan Sports Gallery</h3>
+            <p class="location-copy">Walk in for live gear selection, custom bat knocking, digital racquet stringing, and team kit consultations.</p>
+
+            <div class="wa-address-box">
+              <span>FULL ADDRESS</span>
+              <strong>35 Red Cross Road, Shanmugapuram, Palani</strong>
+            </div>
+
+            <div class="wa-number-box">
+              <span>WHATSAPP &amp; PHONE</span>
+              <strong>+91 81898 46535</strong>
+            </div>
+
+            <div class="wa-address-box">
+              <span>OPENING HOURS</span>
+              <strong>Monday – Sunday &bull; 9:00 AM – 9:00 PM</strong>
+            </div>
+
+            <div class="wa-card-actions">
+              <a class="btn btn-lime" href="https://www.google.com/maps/search/?api=1&query=35+Red+Cross+Road,+Shanmugapuram,+Palani" target="_blank" rel="noopener noreferrer">
+                Get Google Maps Directions
+              </a>
+              <a class="btn btn-outline-light" href="https://wa.me/918189846535?text=Hello%20Nesan%20Sports%20Gallery%2C%20I%20am%20visiting%20your%20Palani%20store." target="_blank" rel="noopener noreferrer">
+                WhatsApp Store
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Congrue-Signature Bright Lime Closing CTA Band -->
+    <section class="lime-cta-band">
+      <div class="container lime-cta-inner">
+        <div>
+          <span class="mono-eyebrow-dark">READY FOR MATCH DAY // PALANI</span>
+          <h2 class="lime-cta-title">Gear up with confidence.</h2>
+          <p class="lime-cta-sub">Visit Nesan Sports Gallery at <strong>35 Red Cross Road, Shanmugapuram, Palani</strong> or message us directly on WhatsApp.</p>
+        </div>
+        <div class="lime-cta-actions">
+          <a class="btn btn-charcoal" href="https://wa.me/918189846535?text=Hello%20Nesan%20Sports%20Gallery%2C%20I%20would%20like%20to%20order%20sports%20equipment." target="_blank" rel="noopener noreferrer">
+            WhatsApp +91 81898 46535
+          </a>
+          <a class="btn btn-outline-charcoal" href="#products">View Product List</a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Architectural Footer -->
   <footer class="site-footer" id="contact">
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="#top" class="brand footer-logo">
-          <span class="brand-mark" aria-hidden="true">NS</span>
+          <span class="brand-mark" aria-hidden="true">NSG</span>
           <span class="brand-text">
-            <span class="brand-name">NASEN SPORTS SHOP</span>
-            <span class="brand-tagline">Pro Athletic Outfitter</span>
+            <span class="brand-name">Nesan Sports Gallery</span>
+            <span class="brand-meta">Palani &bull; Pro Sports Outfitter</span>
           </span>
         </a>
         <p class="footer-about">
-          Your trusted destination for genuine cricket, football, badminton, tennis, and fitness gear — built on honest product guidance and responsive customer service.
+          Match-grade cricket, football, badminton, tennis, and fitness equipment in Palani — backed by honest guidance and responsive customer service.
         </p>
       </div>
 
       <div class="footer-col">
-        <h4>Quick Links</h4>
+        <h4>NAVIGATION</h4>
         <ul>
-          <li><a href="#categories">Sports Categories</a></li>
+          <li><a href="#categories">Categories</a></li>
           <li><a href="#products">Sports Product List</a></li>
           <li><a href="#customer-service">Customer Service</a></li>
           <li><a href="#faq-list">Support FAQs</a></li>
@@ -439,47 +529,48 @@
       </div>
 
       <div class="footer-col">
-        <h4>Customer Care</h4>
+        <h4>SERVICES</h4>
         <ul>
-          <li><a href="#customer-service">Submit Support Request</a></li>
-          <li><a href="#customer-service">7-Day Exchange Policy</a></li>
+          <li><a href="#customer-service">Equipment Sizing Advice</a></li>
           <li><a href="#customer-service">Bat Knocking &amp; Stringing</a></li>
-          <li><a href="#customer-service">Bulk Team &amp; Club Quotes</a></li>
+          <li><a href="#customer-service">7-Day Size Exchange</a></li>
+          <li><a href="#customer-service">Bulk Academy Orders</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Contact &amp; Hours</h4>
+        <h4>STORE &amp; WHATSAPP</h4>
         <ul class="contact-list">
           <li>
-            <span>WhatsApp &amp; Phone:</span>
+            <span>ADDRESS</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=35+Red+Cross+Road,+Shanmugapuram,+Palani" target="_blank" rel="noopener noreferrer">35 Red Cross Road, Shanmugapuram, Palani</a>
+          </li>
+          <li>
+            <span>WHATSAPP &amp; PHONE</span>
             <a href="https://wa.me/918189846535" target="_blank" rel="noopener noreferrer">+91 81898 46535</a>
           </li>
           <li>
-            <span>Store Hours:</span>
+            <span>HOURS</span>
             <span>Mon – Sun: 9:00 AM – 9:00 PM</span>
-          </li>
-          <li>
-            <span>Support Desk:</span>
-            <span>support@nasensports.in</span>
           </li>
         </ul>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <p>&copy; <span id="current-year"></span> Nasen Sports Shop. All rights reserved.</p>
-      <p>Direct WhatsApp Assistance: <a href="https://wa.me/918189846535" target="_blank" rel="noopener noreferrer">+91 81898 46535</a></p>
+      <p>&copy; <span id="current-year"></span> Nesan Sports Gallery. All rights reserved.</p>
+      <p>35 Red Cross Road, Shanmugapuram, Palani &bull; <a href="https://wa.me/918189846535" target="_blank" rel="noopener noreferrer">+91 81898 46535</a></p>
     </div>
   </footer>
 
-  <!-- Slide-over Order / Inquiry Bag Drawer -->
+  <!-- Slide-over Order List Drawer -->
   <aside class="drawer-backdrop" id="bag-backdrop" hidden>
     <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title">
       <div class="drawer-header">
         <div>
+          <span class="mono-index">ORDER SUMMARY</span>
           <h2 id="bag-title">Your Order List</h2>
-          <p class="drawer-subtitle">Send your selected gear straight to Nasen Sports Shop on WhatsApp.</p>
+          <p class="drawer-subtitle">Send your selected gear straight to Nesan Sports Gallery on WhatsApp.</p>
         </div>
         <button class="icon-close" id="close-bag-btn" type="button" aria-label="Close order list">&times;</button>
       </div>
@@ -488,14 +579,14 @@
 
       <div class="drawer-footer" id="bag-footer">
         <div class="bag-total-row">
-          <span>Estimated Total</span>
+          <span>ESTIMATED TOTAL</span>
           <strong id="bag-total">₹0</strong>
         </div>
-        <p class="bag-note">No online payment required now — confirm stock &amp; delivery on WhatsApp.</p>
-        <a id="bag-whatsapp-btn" class="btn btn-wa-solid btn-block" href="https://wa.me/918189846535" target="_blank" rel="noopener noreferrer">
+        <p class="bag-note">No online checkout needed — confirm stock, sizing &amp; delivery on WhatsApp.</p>
+        <a id="bag-whatsapp-btn" class="btn btn-lime btn-block" href="https://wa.me/918189846535" target="_blank" rel="noopener noreferrer">
           Send Order via WhatsApp (+91 81898 46535)
         </a>
-        <button id="clear-bag-btn" class="btn btn-outline btn-block" type="button">Clear Order List</button>
+        <button id="clear-bag-btn" class="btn btn-outline-light btn-block" type="button">Clear Order List</button>
       </div>
     </div>
   </aside>
@@ -508,13 +599,12 @@
     </div>
   </div>
 
-  <!-- Floating WhatsApp Button -->
-  <a class="floating-wa" href="https://wa.me/918189846535?text=Hello%20Nasen%20Sports%20Shop%2C%20I%20have%20a%20question." target="_blank" rel="noopener noreferrer" aria-label="Chat with Nasen Sports Shop on WhatsApp +91 81898 46535">
+  <!-- Floating WhatsApp Dock -->
+  <a class="floating-wa" href="https://wa.me/918189846535?text=Hello%20Nesan%20Sports%20Gallery%2C%20I%20have%20a%20question." target="_blank" rel="noopener noreferrer" aria-label="Chat with Nesan Sports Gallery on WhatsApp +91 81898 46535">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.2-4.96-4.4-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.75 1.24 1.61 2 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.15.48.22.55.34.08.13.08.73-.16 1.41z"/></svg>
-    <span class="floating-wa-text">WhatsApp Us</span>
+    <span class="floating-wa-text">WhatsApp +91 81898 46535</span>
   </a>
 
-  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="app.js"></script>

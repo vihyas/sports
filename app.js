@@ -3,7 +3,7 @@ const WHATSAPP_NUMBER = "918189846535";
 const PRODUCTS = [
   {
     id: "cr-bat-01",
-    name: "Nasen Pro Grade-1 English Willow Cricket Bat",
+    name: "Nesan Pro Grade-1 English Willow Cricket Bat",
     category: "Cricket",
     price: 8990,
     mrp: 10499,
@@ -222,7 +222,7 @@ const PRODUCTS = [
     highlights: [
       "High-rebound cushioning absorbs heel strike on road runs and track",
       "High-abrasion carbon rubber outsole for multi-surface traction",
-      "7-day size exchange guarantee through Nasen Customer Service"
+      "7-day size exchange guarantee through Nesan Sports Gallery Customer Service"
     ]
   },
   {
@@ -263,7 +263,7 @@ const state = {
   category: "All",
   search: "",
   sort: "featured",
-  bag: JSON.parse(localStorage.getItem("nasen_sports_bag") || "[]")
+  bag: JSON.parse(localStorage.getItem("nesan_sports_bag") || "[]")
 };
 
 // Elements
@@ -318,7 +318,7 @@ function showToast(message) {
 }
 
 function saveBag() {
-  localStorage.setItem("nasen_sports_bag", JSON.stringify(state.bag));
+  localStorage.setItem("nesan_sports_bag", JSON.stringify(state.bag));
 }
 
 function getFilteredProducts() {
@@ -364,12 +364,12 @@ function renderProducts() {
   productGrid.innerHTML = list
     .map((product) => {
       const waInquiry = buildWhatsAppUrl(
-        `Hello Nasen Sports Shop, I'm interested in: ${product.name} (${formatINR(product.price)}). Is it available?`
+        `Hello Nesan Sports Gallery, I'm interested in: ${product.name} (${formatINR(product.price)}). Is it available?`
       );
       const stockClass = product.stock === "Low Stock" ? "stock-pill low" : "stock-pill";
 
       return `
-        <article class="product-card" data-id="${product.id}">
+        <article class="product-card tilt-surface" data-id="${product.id}">
           <div class="product-thumb" data-quick-view="${product.id}">
             <img src="${product.image}" alt="${product.name}" loading="lazy" />
             <span class="product-badge">${product.badge}</span>
@@ -385,7 +385,7 @@ function renderProducts() {
             </div>
             <div class="product-actions">
               <button class="btn-card-add" type="button" data-add-bag="${product.id}">
-                + Add to Order List
+                + Order List
               </button>
               <a class="btn-card-wa" href="${waInquiry}" target="_blank" rel="noopener noreferrer" title="Inquire on WhatsApp">
                 WhatsApp
@@ -396,6 +396,8 @@ function renderProducts() {
       `;
     })
     .join("");
+
+  init3DTilt(productGrid.querySelectorAll(".tilt-surface"));
 }
 
 function addToBag(productId) {
@@ -445,12 +447,12 @@ function renderBag() {
       </div>
     `;
     bagTotalEl.textContent = "₹0";
-    bagWhatsappBtn.href = buildWhatsAppUrl("Hello Nasen Sports Shop, I would like help choosing sports equipment.");
+    bagWhatsappBtn.href = buildWhatsAppUrl("Hello Nesan Sports Gallery, I would like help choosing sports equipment.");
     return;
   }
 
   let totalAmount = 0;
-  const lines = ["Hello Nasen Sports Shop, I would like to order / inquire about these items:"];
+  const lines = ["Hello Nesan Sports Gallery, I would like to order / inquire about these items:"];
 
   bagItemsEl.innerHTML = state.bag
     .map((entry) => {
@@ -504,7 +506,7 @@ function openProductModal(productId) {
   if (!product) return;
 
   const waInquiry = buildWhatsAppUrl(
-    `Hello Nasen Sports Shop, please share availability & sizing details for ${product.name} (${formatINR(product.price)}).`
+    `Hello Nesan Sports Gallery, please share availability & sizing details for ${product.name} (${formatINR(product.price)}).`
   );
 
   modalContent.innerHTML = `
@@ -523,8 +525,8 @@ function openProductModal(productId) {
         ${product.highlights.map((h) => `<li>${h}</li>`).join("")}
       </ul>
       <div class="form-actions">
-        <button class="btn btn-primary" type="button" id="modal-add-btn">Add to Order List</button>
-        <a class="btn btn-wa-solid" href="${waInquiry}" target="_blank" rel="noopener noreferrer">
+        <button class="btn btn-lime" type="button" id="modal-add-btn">Add to Order List</button>
+        <a class="btn btn-outline-lime" href="${waInquiry}" target="_blank" rel="noopener noreferrer">
           Ask on WhatsApp
         </a>
       </div>
@@ -688,7 +690,7 @@ serviceForm.addEventListener("submit", (event) => {
   if (!data) return;
 
   const waText = [
-    "Hello Nasen Sports Shop Customer Service,",
+    "Hello Nesan Sports Gallery Customer Service,",
     `Name: ${data.name}`,
     `Phone: ${data.phone}`,
     `Topic: ${data.topic}`,
@@ -709,10 +711,10 @@ saveTicketBtn.addEventListener("click", () => {
   const data = validateServiceForm();
   if (!data) return;
 
-  const ticketId = `NS-${Math.floor(100000 + Math.random() * 900000)}`;
-  const tickets = JSON.parse(localStorage.getItem("nasen_support_tickets") || "[]");
+  const ticketId = `NSG-${Math.floor(100000 + Math.random() * 900000)}`;
+  const tickets = JSON.parse(localStorage.getItem("nesan_support_tickets") || "[]");
   tickets.push({ ticketId, ...data, createdAt: new Date().toISOString() });
-  localStorage.setItem("nasen_support_tickets", JSON.stringify(tickets));
+  localStorage.setItem("nesan_support_tickets", JSON.stringify(tickets));
 
   formFeedback.className = "form-feedback success";
   formFeedback.innerHTML = `Support ticket <strong>${ticketId}</strong> logged for ${data.name}. For faster resolution, message us on WhatsApp at <strong>+91 81898 46535</strong> with your ticket ID.`;
@@ -720,7 +722,42 @@ saveTicketBtn.addEventListener("click", () => {
   serviceForm.reset();
 });
 
+function init3DTilt(elements) {
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const isTouch = window.matchMedia("(pointer: coarse)").matches;
+  if (prefersReduced || isTouch) return;
+
+  elements.forEach((el) => {
+    if (el.dataset.tiltBound === "true") return;
+    el.dataset.tiltBound = "true";
+
+    let rafId = null;
+    const maxTilt = el.classList.contains("hero-3d-card") ? 10 : 7;
+
+    el.addEventListener("pointermove", (event) => {
+      const rect = el.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+      const rotateY = (x - 0.5) * maxTilt * 2;
+      const rotateX = (0.5 - y) * maxTilt * 2;
+
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        el.style.setProperty("--mx", `${(x * 100).toFixed(1)}%`);
+        el.style.setProperty("--my", `${(y * 100).toFixed(1)}%`);
+        el.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+      });
+    });
+
+    el.addEventListener("pointerleave", () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      el.style.transform = "";
+    });
+  });
+}
+
 // Initialize
 document.getElementById("current-year").textContent = String(new Date().getFullYear());
+init3DTilt(document.querySelectorAll(".tilt-surface"));
 renderProducts();
 renderBag();
